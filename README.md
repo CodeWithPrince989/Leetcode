@@ -15,6 +15,7 @@
 | [0053-maximum-subarray](https://github.com/CodeWithPrince989/Leetcode/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/CodeWithPrince989/Leetcode/tree/master/0054-spiral-matrix) |
 | [0078-subsets](https://github.com/CodeWithPrince989/Leetcode/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/CodeWithPrince989/Leetcode/tree/master/0079-word-search) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/CodeWithPrince989/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/CodeWithPrince989/Leetcode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0268-missing-number](https://github.com/CodeWithPrince989/Leetcode/tree/master/0268-missing-number) |
@@ -47,6 +48,7 @@
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/CodeWithPrince989/Leetcode/tree/master/0054-spiral-matrix) |
+| [0079-word-search](https://github.com/CodeWithPrince989/Leetcode/tree/master/0079-word-search) |
 | [2022-convert-1d-array-into-2d-array](https://github.com/CodeWithPrince989/Leetcode/tree/master/2022-convert-1d-array-into-2d-array) |
 ## Simulation
 |  |
@@ -114,6 +116,7 @@
 | [0017-letter-combinations-of-a-phone-number](https://github.com/CodeWithPrince989/Leetcode/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0020-valid-parentheses](https://github.com/CodeWithPrince989/Leetcode/tree/master/0020-valid-parentheses) |
 | [0049-group-anagrams](https://github.com/CodeWithPrince989/Leetcode/tree/master/0049-group-anagrams) |
+| [0079-word-search](https://github.com/CodeWithPrince989/Leetcode/tree/master/0079-word-search) |
 | [0242-valid-anagram](https://github.com/CodeWithPrince989/Leetcode/tree/master/0242-valid-anagram) |
 | [1061-lexicographically-smallest-equivalent-string](https://github.com/CodeWithPrince989/Leetcode/tree/master/1061-lexicographically-smallest-equivalent-string) |
 | [1096-brace-expansion-ii](https://github.com/CodeWithPrince989/Leetcode/tree/master/1096-brace-expansion-ii) |
@@ -129,6 +132,7 @@
 | [0017-letter-combinations-of-a-phone-number](https://github.com/CodeWithPrince989/Leetcode/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0047-permutations-ii](https://github.com/CodeWithPrince989/Leetcode/tree/master/0047-permutations-ii) |
 | [0078-subsets](https://github.com/CodeWithPrince989/Leetcode/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/CodeWithPrince989/Leetcode/tree/master/0079-word-search) |
 | [1096-brace-expansion-ii](https://github.com/CodeWithPrince989/Leetcode/tree/master/1096-brace-expansion-ii) |
 ## Union-Find
 |  |
@@ -155,6 +159,7 @@
 ## Depth-First Search
 |  |
 | ------- |
+| [0079-word-search](https://github.com/CodeWithPrince989/Leetcode/tree/master/0079-word-search) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/CodeWithPrince989/Leetcode/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 ## Binary Tree
 |  |
