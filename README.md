@@ -74,6 +74,7 @@
 | [0009-palindrome-number](https://github.com/CodeWithPrince989/Leetcode/tree/master/0009-palindrome-number) |
 | [0050-powx-n](https://github.com/CodeWithPrince989/Leetcode/tree/master/0050-powx-n) |
 | [0268-missing-number](https://github.com/CodeWithPrince989/Leetcode/tree/master/0268-missing-number) |
+| [0793-preimage-size-of-factorial-zeroes-function](https://github.com/CodeWithPrince989/Leetcode/tree/master/0793-preimage-size-of-factorial-zeroes-function) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/CodeWithPrince989/Leetcode/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3870-count-commas-in-range](https://github.com/CodeWithPrince989/Leetcode/tree/master/3870-count-commas-in-range) |
 | [3871-count-commas-in-range-ii](https://github.com/CodeWithPrince989/Leetcode/tree/master/3871-count-commas-in-range-ii) |
@@ -81,6 +82,7 @@
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/CodeWithPrince989/Leetcode/tree/master/0268-missing-number) |
+| [0793-preimage-size-of-factorial-zeroes-function](https://github.com/CodeWithPrince989/Leetcode/tree/master/0793-preimage-size-of-factorial-zeroes-function) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/CodeWithPrince989/Leetcode/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
 ## Bit Manipulation
 |  |
