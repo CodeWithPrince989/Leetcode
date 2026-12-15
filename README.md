@@ -45,6 +45,7 @@
 |  |
 | ------- |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/CodeWithPrince989/Leetcode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
+| [0402-remove-k-digits](https://github.com/CodeWithPrince989/Leetcode/tree/master/0402-remove-k-digits) |
 ## Matrix
 |  |
 | ------- |
@@ -123,6 +124,7 @@
 | [0049-group-anagrams](https://github.com/CodeWithPrince989/Leetcode/tree/master/0049-group-anagrams) |
 | [0079-word-search](https://github.com/CodeWithPrince989/Leetcode/tree/master/0079-word-search) |
 | [0242-valid-anagram](https://github.com/CodeWithPrince989/Leetcode/tree/master/0242-valid-anagram) |
+| [0402-remove-k-digits](https://github.com/CodeWithPrince989/Leetcode/tree/master/0402-remove-k-digits) |
 | [1061-lexicographically-smallest-equivalent-string](https://github.com/CodeWithPrince989/Leetcode/tree/master/1061-lexicographically-smallest-equivalent-string) |
 | [1096-brace-expansion-ii](https://github.com/CodeWithPrince989/Leetcode/tree/master/1096-brace-expansion-ii) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/CodeWithPrince989/Leetcode/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
@@ -176,6 +178,7 @@
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/CodeWithPrince989/Leetcode/tree/master/0020-valid-parentheses) |
+| [0402-remove-k-digits](https://github.com/CodeWithPrince989/Leetcode/tree/master/0402-remove-k-digits) |
 | [1096-brace-expansion-ii](https://github.com/CodeWithPrince989/Leetcode/tree/master/1096-brace-expansion-ii) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/CodeWithPrince989/Leetcode/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [2390-removing-stars-from-a-string](https://github.com/CodeWithPrince989/Leetcode/tree/master/2390-removing-stars-from-a-string) |
@@ -196,4 +199,8 @@
 |  |
 | ------- |
 | [0050-powx-n](https://github.com/CodeWithPrince989/Leetcode/tree/master/0050-powx-n) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0402-remove-k-digits](https://github.com/CodeWithPrince989/Leetcode/tree/master/0402-remove-k-digits) |
 <!---LeetCode Topics End-->
